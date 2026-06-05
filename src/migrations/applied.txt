@@ -1,0 +1,4 @@
+Applied migrations:
+1749149477_create_financial_periods at 2026-06-05T18:33:12.258Z
+1749149838_alter_periods_use_storage_urls at 2026-06-05T18:37:32.949Z
+1749150396_create_app_users at 2026-06-05T18:48:58.719Z
